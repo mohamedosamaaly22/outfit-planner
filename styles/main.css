@@ -437,3 +437,29 @@ figcaption {
     grid-template-columns: 1fr;
   }
 }
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.primary-content,
+.table-wrapper {
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 860px) {
+  .outfit-table th,
+  .outfit-table td {
+    padding: 8px 10px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  figure img,
+  .featured-figure img {
+    height: 210px;
+  }
+}
