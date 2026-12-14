@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleSync | Outfit Planner - Style Request</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-flex">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">&#9733;</span>
+        <h1>StyleSync Outfit Planner</h1>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">&#127968; Home</a></li>
+          <li><a href="catalog.html">&#128085; Outfit Catalog</a></li>
+          <li><a href="contact.html" class="active">&#9993; Style Request</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <div class="primary-content">
+      <section class="form-section">
+        <h2>Request a Custom Outfit Plan</h2>
+        <p>
+          Fill out your details and occasion below so we can suggest a tailored look combination for your schedule.
+        </p>
+
+        <form action="#" method="post" class="outfit-form">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full_name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email-address">Email Address</label>
+            <input type="email" id="email-address" name="email" placeholder="name@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="occasion-select">Occasion / Dress Code</label>
+            <select id="occasion-select" name="occasion">
+              <option value="">-- Choose an occasion --</option>
+              <option value="casual">Everyday Casual</option>
+              <option value="office">Office &amp; Business</option>
+              <option value="event">Formal Event / Dinner</option>
+              <option value="travel">Weekend &amp; Travel</option>
+            </select>
+          </div>
+
+          <fieldset class="form-group">
+            <legend>Preferred Season</legend>
+            <div class="choice-row">
+              <label class="choice-item">
+                <input type="radio" name="season" value="spring-summer">
+                <span>Spring / Summer</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="season" value="autumn-winter">
+                <span>Autumn / Winter</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="style-notes">Color &amp; Fit Preferences</label>
+            <textarea id="style-notes" name="notes" rows="4" placeholder="Mention favorite colors, relaxed or tailored fit, or pieces you already own..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="choice-item">
+              <input type="checkbox" name="tips_opt_in" value="yes">
+              <span>Send me weekly wardrobe tips and seasonal lookbooks</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit Outfit Request</button>
+        </form>
+      </section>
+    </div>
+
+    <aside class="sidebar">
+      <h3>Consultation Info</h3>
+      <p>
+        Include your main occasion and preferred colors to get the most accurate outfit pairing.
+      </p>
+      <hr>
+      <h3>Style Resources</h3>
+      <ul class="sidebar-links">
+        <li><a href="https://www.gq.com/style" target="_blank" rel="noopener noreferrer">&#8599; GQ Style Guides</a></li>
+        <li><a href="https://www.vogue.com/fashion" target="_blank" rel="noopener noreferrer">&#8599; Vogue Fashion Trends</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 StyleSync Outfit Planner. All rights reserved.</p>
+      <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+    </div>
+  </footer>
+
+</body>
+</html>
